@@ -1,0 +1,12 @@
+// Paths are relative to the project folder (build-setup.cmd runs rc from there).
+#include "setup_res.h"
+
+1 24 "src\\setup\\setup.manifest"
+
+IDR_VERSION_DLL RCDATA "build\\version.dll"
+IDR_NVDA32 RCDATA "nvda\\nvdaControllerClient.dll"
+IDR_MEG RCDATA "build\\UAWAccess.meg"
+IDR_PROXY RCDATA "build\\launcher\\VCRUNTIME140.dll"
+IDR_PY_LAUNCHER RCDATA "src\\launcher\\uaw_access\\uaw_launcher_access.py"
+IDR_PY_SETTINGS RCDATA "src\\launcher\\uaw_access\\uaw_settings_access.py"
+IDR_NVDA64 RCDATA "nvda\\x64\\nvdaControllerClient.dll"

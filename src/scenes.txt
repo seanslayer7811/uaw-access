@@ -1,0 +1,46 @@
+# GUI scene scripts that get the UAW Access hook (names of Data\Scripts\GUI\*.lua).
+# Front end
+MainMenu
+Audio_Options_Dialog
+Video_Options_Dialog
+Advanced_Video_Options_Dialog
+Revert_Video_DialogBox
+Gameplay_Options_Dialog
+Keyboard_Configuration_Scene
+KC_Confirm_Changes_Dialog
+Skirmish_Setup_Dialog
+Load_Game_Dialog
+Save_Game_Dialog
+Scenario_Setup_Dialog
+Mod_Dialog
+Select_Main_Campaign
+# In a match: the pause menu (Escape) and the Options it opens
+Ingame_Global_Dialog_Wrapper
+Game_Options_Dialog
+Options_Dialog
+# Message boxes
+Yes_No_Ok_Dialog
+DialogBox
+Quit_DialogBox
+Retry_Dialog
+Countdown_Dialog
+Disconnect_Dialog
+# Multiplayer
+Network_Progress_Bar
+LAN_Lobby_Dialog
+Internet_Lobby_Dialog
+Network_Lobby_Dialog
+Live_Profile_Game_Dialog
+Ranked_Game_Dialog
+Leaderboard_Dialog
+Player_List_Dialog
+# After a battle
+Simple_Battle_End_Dialog
+Advanced_Battle_End_Dialog
+Post_Battle_Scene
+Post_Campaign_Scene
+# In a match: the command bars (Z and the build menu only)
+Novus_Tactical_Command_Bar
+Alien_Tactical_Command_Bar
+Masari_Tactical_Command_Bar
+Military_Tactical_Command_Bar
